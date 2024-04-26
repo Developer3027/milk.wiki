@@ -5,7 +5,7 @@ _Resources_
 _org design_ : [dribble](https://dribbble.com/shots/21694155-Blog-home-page-Untitled-UI)
 
 ## Intro
-The blog has several purposes. 
+I have been wanting a blog for some time, just never dove into it. I played with the concept a few times but it never went anywhere. With this project it was kinda important. Not only is it an learning tool I never flushed out, but it will be very useful in another section to this project. If those weren't great reasons enough, I can pack it will functionality to show I can do a thing. The blog has several main purposes. 
 * General purpose - this is where I can write articles for what ever suits my purpose, be them opinions or to help learn a subject. If I see a movie and want to give some thoughts or I need to get a hold on Javascript, I have this blog.
 * Erudition Articles - Articles that have been written to better understand a subject with tech, will be used within Erudition.
 
