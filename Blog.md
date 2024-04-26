@@ -1,16 +1,32 @@
 # Blog
 
-The blog has a few purposes. I will learn a lot by building it. I will write articles to help set that knowledge and hopefully help others. Second, it is used within Erudition. I really like this [design](https://dribbble.com/shots/21694155-Blog-home-page-Untitled-UI) concept found on dribble.
+_Resources_
+
+_org design_ : [dribble](https://dribbble.com/shots/21694155-Blog-home-page-Untitled-UI)
+
+## Intro
+The blog has several purposes. 
+* General purpose - this is where I can write articles for what ever suits my purpose, be them opinions or to help learn a subject. If I see a movie and want to give some thoughts or I need to get a hold on Javascript, I have this blog.
+* Erudition Articles - Articles that have been written to better understand a subject with tech, will be used within Erudition.
 
 ## Functionality:
-* CRUD functionality
-* Rich text content
-* Display image
-* Schedule system for blogs
-* Published blogs are public
-* User can create, edit, destroy own blogs
-* Author for blogs
-* View counter on blogs
-* Categories for blogs
-* Suggest next blogs to read given category
-* Navigation at blog end
+* Author - user name - include short description or bio for author
+* Date Time: May 21, 2023 AM EDT with rail ago: 6 hours ago
+* Category - List of categories ideas:
+    * Tech
+    * Cooking
+    * Erudition
+* Schedule system for articles
+* Sort articles by category
+* Tags - article may have many tags. Tag would be sub-categories? For example: Language would be category with Ruby, Javascript, Typescript tags.
+* Cover Image - Main image for article
+* Title - title of article
+* Content - main section of article
+    * Rich Text editor
+    * Ability to include images, links, quotes, code snippets, etc
+* Navigation at the bottom of article
+* Recommended articles to read at bottom of article
+* View counter for articles
+* Rating system for articles - thumbs up or stars
+* How long to read functionality
+* Comment if member.
